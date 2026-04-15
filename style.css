@@ -1,0 +1,282 @@
+.gabagoo {
+  max-width: auto;
+  margin: 0 auto;
+}
+
+h1 {
+    font-family: "pixelify sans";
+}
+
+body {
+  margin: 0;
+  font-family: "pixelify sans";
+}
+
+p {
+    color: #000;
+font-family: "Bakbak One";
+font-size: clamp(20px, 5vw, 35px);
+
+
+padding-left: 50px;
+padding-right: 50px;
+}
+
+.menu {
+  background: #4aa3df;
+  color: white;
+  padding-left: 20px;
+  padding-top: clamp(50px, 5vw, 100px);
+  padding-bottom: 50px;
+  
+  display: flex;
+  flex-direction: column;
+  
+  transform: skewY(5deg);
+}
+
+.menu-yellow {
+  background: #ECFF3D;
+  color: rgb(0, 0, 0);
+  padding-left: 20px;
+  padding-top: clamp(50px, 5vw, 100px);
+  padding-bottom: 50px;
+  
+  display: flex;
+  flex-direction: column;
+  
+  transform: skewY(-5deg);
+}
+
+.menu-red {
+  background: #D30000;
+  color: rgb(0, 0, 0);
+  padding-left: 20px;
+  padding-top: clamp(50px, 5vw, 100px);
+  padding-bottom: 50px;
+  
+  display: flex;
+  flex-direction: column;
+  
+  transform: skewY(-5deg);
+}
+
+.logo {
+  margin: 0 0 10px 0;
+  color: #000;
+}
+
+.nav-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 60px;
+}
+
+.nav-links li {
+  font-size: clamp(25px, 5vw, 200px);
+}
+
+.slimeski {
+    font-family: "pixelify sans";
+  color: black;
+    font-size: clamp(40px, 5vw, 300px);
+}
+
+.slimeski2 {
+    font-family: "pixelify sans";
+    font-size: clamp(40px, 5vw, 300px);
+    transform: skewY(5deg);
+}
+
+.slimeski22 {
+    font-family: "pixelify sans";
+    font-size: clamp(40px, 5vw, 300px);
+    transform: skewY(10deg);
+    align-self: flex-end;
+    padding-right: 20px;
+}
+
+.slimeski23 {
+    font-family: "pixelify sans";
+  color: black;
+    font-size: clamp(40px, 5vw, 300px);
+    align-self: flex-start;
+}
+
+.slimeski3ski {
+    font-family: "pixelify sans";
+  color: black;
+    font-size: clamp(40px, 5vw, 300px);
+    padding-bottom: 100px;
+}
+
+img {
+  width: 80%;
+}
+
+.gallade {
+justify-content: center;
+display: flex;
+align-items: center;
+padding-top: 80px;
+padding-bottom: 200px;
+  transform: skewY(-5deg);
+}
+
+.tline {
+  background: #ffffff;
+  color: rgb(0, 0, 0);
+  padding-left: 20px;
+  padding-bottom: 10px;
+  
+  display: flex;
+  flex-direction: column;
+  
+  transform: skewY(5deg);
+}
+
+.about {
+  background: #4aa3df;
+  color: white;
+  padding-left: 20px;
+  padding-top: 10px;
+  padding-bottom: 100px;
+  
+  display: flex;
+  flex-direction: column;
+  
+  transform: skewY(deg);
+}
+
+.goopy {
+  transform: skewy(deg);
+  color: white;
+  text-decoration: none;
+}
+
+.evilgoopy {
+  transform: skewy(deg);
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+}
+
+.doopy {
+  transform: skewy(-5deg);
+  color: rgb(0, 0, 0);
+}
+
+.dexleft {
+  transform: skewy(5deg);
+  color: rgb(0, 0, 0);
+  align-self: flex-start;
+}
+
+.dexright {
+  transform: skewy(5deg);
+  color: rgb(0, 0, 0);
+  align-items: flex-end;
+  align-content: flex-start;
+  align-self: flex-end;
+}
+
+.feltleft {
+  width: 100px;
+  height: 100px;
+  align-self: flex-start;
+    padding-bottom: 60px;
+}
+
+.feltright {
+  width: 100px;
+  height: 100px;
+  align-items: flex-end;
+  align-self: flex-end;
+  padding-right: 20px;
+  transform: skewY(10deg);
+  padding-bottom: 20px;
+}
+
+.index {
+  background: #ffffff;
+  color: white;
+  padding-left: 20px;
+  padding-top: 10px;
+  padding-bottom: 50px;
+  
+  display: flex;
+  flex-direction: column;
+  
+  transform: skewY(-5deg);
+}
+
+.index2 {
+  background: #ffffff;
+  color: rgb(0, 0, 0);
+  padding-left: 20px;
+  padding-top: 10px;
+  padding-bottom: 50px;
+  
+  display: flex;
+  flex-direction: column;
+  
+  transform: skewY(-5deg);
+}
+
+.index3 {
+  background: #ECFF3D;
+  color: rgb(0, 0, 0);
+  padding-left: 20px;
+  padding-top: 10px;
+  padding-bottom: 50px;
+  
+  display: flex;
+  flex-direction: column;
+  
+  transform: skewY(-5deg);
+}
+
+.scroll-menu {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  padding-bottom: 100px;
+
+}
+
+.scroll-menu img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+.footer {
+  background: #000;
+  padding: 100px;
+  color: white;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  font-family: "pixelify sans";
+  color: rgb(255, 255, 255);
+  font-size: clamp(2px, 2vw, 20px);
+
+}
+
+
+
+.home {
+  background: #4aa3df;
+}
+
+.home-yellow {
+  background: #ECFF3D;
+}
+
+.home-red {
+  background: #D30000;
+}
